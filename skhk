@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Page</title>
+</head>
+<body>
+
+<h1>Hello</h1>
+
+<p>
+This is a page with stuff I wrote.
+</p>
+
+<p>
+It loads instantly and will never change.
+</p>
+
+</body>
+</html>
